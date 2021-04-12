@@ -7,3 +7,8 @@
 
 4. Click on Enable button for cloud vision API.
 <img width="960" alt="Screenshot (150)" src="https://user-images.githubusercontent.com/38745074/114468652-aded1300-9ba0-11eb-90a0-b46b402782fb.png">
+
+5. Go to navigation menu-> APIs & Services -> Credentials-> Click on Create credentials and create both API key- Json format and service account.
+<img width="960" alt="Screenshot (151)" src="https://user-images.githubusercontent.com/38745074/114468958-2227b680-9ba1-11eb-8b45-6933b7747b1b.png">
+
+6. 
